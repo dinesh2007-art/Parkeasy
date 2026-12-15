@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /driver/
+Disallow: /owner/
+Disallow: /admin
+
+Sitemap: https://parkeasy.app/sitemap.xml
